@@ -30,6 +30,7 @@
 - **CH03** · [page 지시자](CH03_디렉티브태그/page_import.jsp)로 `Date` 클래스 불러오기. [include 지시자](CH03_디렉티브태그/include02.jsp)로 헤더와 푸터를 본문에 합치고 헤더에 방문 횟수 표시
 - **CH04** · [jsp:forward](CH04_액션태그/forward.jsp)로 날짜 페이지에 요청 전달. [jsp:include](CH04_액션태그/include.jsp)로 날짜 페이지의 출력 결과를 현재 페이지에 삽입
 
+
 ### 2. Java와 JSP에서 MySQL 연결
 
 | 실습 파일 | 구현 내용 |
@@ -39,10 +40,6 @@
 | [JDBC_Ex3.java](PPT05강_JDBCProgramming/JDBC_Ex3.java) | `executeUpdate()`로 학생 추가 → 학번 수정 → 해당 학생 삭제 |
 | [dbconn.jsp](PPT10강_DB연동및활용/dbconn.jsp) | JSP에서 `DriverManager.getConnection()`에 접속 URL과 계정 정보를 넘겨 연결 객체 생성 |
 
-
-> **다음에 실행하기 전에 고칠 것**
-> - `JDBC_Ex3.java`에서 테이블명 `sudent` → `student`로 수정
-> - `INSERT` 문에서 열 목록 뒤에 닫는 괄호 `)` 추가
 
 
 ### 3. JSP 내장 객체와 폼 처리
@@ -59,4 +56,6 @@
 
 - **JSP Book Market** · [도서 쇼핑몰 과제 백업 ZIP]( )
 - **WebDB** · [음료와 디저트 이미지](WebDB_Project/image/) · [Tomcat 10.1 설정 파일](WebDB_Project/server/Servers/)
+
+
 
