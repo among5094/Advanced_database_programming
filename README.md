@@ -56,7 +56,7 @@
 
 ### 4. 프로젝트 자료
 
-- **JSP Book Market** · [도서 쇼핑몰 과제 백업 ZIP]( )
+- **JSP Book Market** · [도서 쇼핑몰 과제 백업 ZIP](https://github.com/among5094/Advanced_database_programming/tree/main/jspBookMarket_Task)
 - **WebDB** · [음료와 디저트 이미지](WebDB_Project/image/) · [Tomcat 10.1 설정 파일](WebDB_Project/server/Servers/)
 
 
