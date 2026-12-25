@@ -21,6 +21,7 @@
 | 2024.12.28 | [PPT 10 DB 연동 및 활용](PPT10강_DB연동및활용/) | JSP에서 MySQL의 `JSPBookDB`에 연결하는 코드 작성 |
 | 2025.04.14 | [CH05 시각화 라이브러리 2](week05_CH05_시각화_라이브러리2/CH05_연습문제.ipynb) | 건강 관련 변수의 분포와 상관관계를 그래프로 비교 |
 
+<br>
 
 ## 🌐 실습 내용 정리
 
@@ -30,6 +31,7 @@
 - **CH03** · [page 지시자](CH03_디렉티브태그/page_import.jsp)로 `Date` 클래스 불러오기. [include 지시자](CH03_디렉티브태그/include02.jsp)로 헤더와 푸터를 본문에 합치고 헤더에 방문 횟수 표시
 - **CH04** · [jsp:forward](CH04_액션태그/forward.jsp)로 날짜 페이지에 요청 전달. [jsp:include](CH04_액션태그/include.jsp)로 날짜 페이지의 출력 결과를 현재 페이지에 삽입
 
+<br>
 
 ### 2. Java와 JSP에서 MySQL 연결
 
@@ -40,7 +42,7 @@
 | [JDBC_Ex3.java](PPT05강_JDBCProgramming/JDBC_Ex3.java) | `executeUpdate()`로 학생 추가 → 학번 수정 → 해당 학생 삭제 |
 | [dbconn.jsp](PPT10강_DB연동및활용/dbconn.jsp) | JSP에서 `DriverManager.getConnection()`에 접속 URL과 계정 정보를 넘겨 연결 객체 생성 |
 
-
+<br>
 
 ### 3. JSP 내장 객체와 폼 처리
 
@@ -50,12 +52,15 @@
 | `response` | [로그인 처리](PPT08강_내장객체/response01_process.jsp)에서 입력값에 따라 성공·실패 페이지로 이동. [자동 새로고침](PPT08강_내장객체/response02.jsp)과 [404 오류 응답](PPT08강_내장객체/response03.jsp)도 실습 |
 | `out` | [입력 폼](PPT08강_내장객체/out02.jsp)에서 전송한 값을 [처리 페이지](PPT08강_내장객체/out02_process.jsp)에서 `out.println()`으로 출력 |
 
-
+<br>
 
 ### 4. 프로젝트 자료
 
 - **JSP Book Market** · [도서 쇼핑몰 과제 백업 ZIP]( )
 - **WebDB** · [음료와 디저트 이미지](WebDB_Project/image/) · [Tomcat 10.1 설정 파일](WebDB_Project/server/Servers/)
+
+
+<br>
 
 
 
